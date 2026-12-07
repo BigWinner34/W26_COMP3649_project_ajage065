@@ -1,7 +1,7 @@
 import System.Environment
 import System.Directory
-import Part2.Scanner
-import Part2.Parser
+import Haskell.Scanner
+import Haskell.Parser
 
 main :: IO ()
 main = do

@@ -1,13 +1,13 @@
-module Part2.Parser(
+module Haskell.Parser(
     parse
 )
 where
 
 import Prelude hiding (null)
 import Data.Set hiding (drop, take)
-import Part2.Scanner
-import Part2.IntCode
-import Part2.Operation
+import Haskell.Scanner
+import Haskell.IntCode
+import Haskell.Operation
 
 {-
     Produces intermediate code by parsing the list of tokens representing it.

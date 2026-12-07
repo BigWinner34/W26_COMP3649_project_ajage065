@@ -1,7 +1,7 @@
 import sys
 from pathlib import Path
 
-sys.path.append(str((Path(__file__).resolve().parent.parent / "Part1")))
+sys.path.append(str((Path(__file__).resolve().parent.parent / "Python")))
 
 from scanner import Scanner
 from input import Parser

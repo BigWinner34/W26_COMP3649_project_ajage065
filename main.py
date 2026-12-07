@@ -1,7 +1,7 @@
 import sys
 import os
 
-sys.path.append(os.path.join(os.path.dirname(__file__), 'Part1'))
+sys.path.append(os.path.join(os.path.dirname(__file__), 'Python'))
 
 from scanner import Scanner
 from input import Parser

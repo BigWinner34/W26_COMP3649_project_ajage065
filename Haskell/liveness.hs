@@ -1,4 +1,4 @@
-module Part2.Liveness (
+module Haskell.Liveness (
     InterferenceGraph,
     Region,
     scanIntCode,
@@ -14,8 +14,8 @@ import Data.Char
 import Prelude hiding (lookup)
 import Data.Map hiding (foldr, filter)
 import Data.List (elemIndex, sort)
-import Part2.IntCode
-import Part2.Region
+import Haskell.IntCode
+import Haskell.Region
 
 
 scanIntCode :: IntCode -> Liveness

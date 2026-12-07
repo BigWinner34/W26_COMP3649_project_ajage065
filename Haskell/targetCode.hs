@@ -1,4 +1,4 @@
-module Part2.TargetCode (
+module Haskell.TargetCode (
     Command,
     TargetCode,
     newCommand,
@@ -8,7 +8,7 @@ module Part2.TargetCode (
 )
 where
 
-import Part2.Operation
+import Haskell.Operation
 
 newCommand :: Operation -> String -> String -> Command
 

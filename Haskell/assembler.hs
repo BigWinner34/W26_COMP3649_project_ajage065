@@ -1,15 +1,15 @@
-module Part2.Assembler (
+module Haskell.Assembler (
     translateCode
 )
 where
 
 import Data.Maybe
 import Text.Read
-import Part2.IntCode
-import Part2.TargetCode
-import Part2.ColorState
-import Part2.Operation
-import Part2.Region
+import Haskell.IntCode
+import Haskell.TargetCode
+import Haskell.ColorState
+import Haskell.Operation
+import Haskell.Region
 
 {-
     Produces the assembly code equivalent to the given sequence of intermediate three-address instruction code

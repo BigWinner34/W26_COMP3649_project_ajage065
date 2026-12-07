@@ -1,8 +1,8 @@
 import System.Environment
 import System.Directory
-import Part2.Scanner
-import Part2.Parser
-import Part2.Liveness
+import Haskell.Scanner
+import Haskell.Parser
+import Haskell.Liveness
 
 main :: IO ()
 main = do

@@ -1,4 +1,4 @@
-module Part2.Scanner(
+module Haskell.Scanner(
     TokenType (..),
     Token,
     tokenize,
@@ -9,7 +9,7 @@ module Part2.Scanner(
 ) where
 
 import Data.Char
-import Part2.Operation
+import Haskell.Operation
 
 tokenize :: String -> [Token]
 getAlias :: Token -> String

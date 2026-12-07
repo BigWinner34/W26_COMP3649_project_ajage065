@@ -1,4 +1,4 @@
-module Part2.ColorGraph (
+module Haskell.ColorGraph (
     ColorGraph,
     newColorGraph,
     color
@@ -6,9 +6,9 @@ module Part2.ColorGraph (
 where
 import Data.Set hiding (take, drop)
 import Data.List (sortBy)
-import Part2.Liveness
-import Part2.Region
-import Part2.ColorState
+import Haskell.Liveness
+import Haskell.Region
+import Haskell.ColorState
 
 newColorGraph :: InterferenceGraph -> Int -> ColorGraph
 color :: ColorGraph -> [ColorState]

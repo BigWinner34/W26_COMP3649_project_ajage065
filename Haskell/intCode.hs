@@ -1,4 +1,4 @@
-module Part2.IntCode (
+module Haskell.IntCode (
     Instruction,
     IntCode,
     VarSet,
@@ -19,7 +19,7 @@ where
 
 import Data.Set hiding (foldr)
 import Data.List (intercalate)
-import Part2.Operation
+import Haskell.Operation
 
 newInstruction :: String -> String -> Maybe String -> Maybe Operation -> Instruction
 getInstructionDest :: Instruction -> String

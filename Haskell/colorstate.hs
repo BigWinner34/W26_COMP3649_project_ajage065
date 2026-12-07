@@ -1,4 +1,4 @@
-module Part2.ColorState (
+module Haskell.ColorState (
     ColorState,
     Choice,
     emptyState,
@@ -9,7 +9,7 @@ module Part2.ColorState (
 where
 
 import Data.List (sortBy)
-import Part2.Region
+import Haskell.Region
 
 {-
     [Choice]: List of color, region choices that have been applied successfully thus far.

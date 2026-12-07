@@ -1,10 +1,10 @@
 import System.Environment
 import System.Directory
-import Part2.Scanner
-import Part2.Parser
-import Part2.Liveness
-import Part2.ColorGraph
-import Part2.Assembler
+import Haskell.Scanner
+import Haskell.Parser
+import Haskell.Liveness
+import Haskell.ColorGraph
+import Haskell.Assembler
 
 main :: IO ()
 main = do

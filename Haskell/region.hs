@@ -1,4 +1,4 @@
-module Part2.Region(
+module Haskell.Region(
     Region,
     newRegion,
     getRegionVar,

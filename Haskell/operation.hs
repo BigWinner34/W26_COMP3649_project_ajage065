@@ -1,4 +1,4 @@
-module Part2.Operation(
+module Haskell.Operation(
     Operation (..),
     operators,
     isOperator,
